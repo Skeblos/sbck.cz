@@ -1,39 +1,181 @@
 <!DOCTYPE html>
 <html lang="cs">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="IT specialista se zaměřením na DevOps a systémovou administraci. Nabízím profesionální IT služby pro vaše projekty.">
-    <meta name="keywords" content="devops, itops, systémová administrace, linux, cloud, kubernetes, docker, automatizace, IT konzultace">
-    <meta property="og:title" content="IT Specialista - DevOps & Systémová Administrace">
-    <meta property="og:description" content="IT specialista se zaměřením na DevOps a systémovou administraci. Nabízím profesionální IT služby pro vaše projekty.">
-    <meta property="og:type" content="website">
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="IT Specialista - DevOps & Systémová Administrace">
-    <meta name="twitter:description" content="IT specialista se zaměřením na DevOps a systémovou administraci. Nabízím profesionální IT služby pro vaše projekty.">
-    <title>IT Specialista - DevOps & Systémová Administrace</title>
-    <script src="https://resource.trickle.so/vendor_lib/unpkg/react@18/umd/react.production.min.js"></script>
-    <script src="https://resource.trickle.so/vendor_lib/unpkg/react-dom@18/umd/react-dom.production.min.js"></script>
-    <script src="https://resource.trickle.so/vendor_lib/unpkg/@babel/standalone/babel.min.js"></script>
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
-    <link href="styles/main.css" rel="stylesheet">
-    <link href="styles/animations.css" rel="stylesheet">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>sbck.cz: monitoring, Kubernetes a správa serverů</title>
+  <meta name="description" content="Monitoring (Zabbix, Prometheus, Grafana), Kubernetes a pipeline v Azure DevOps, správa Linuxu a Windows serverů a malé weby pro firmy bez vlastního ops týmu.">
+  <meta property="og:title" content="sbck.cz: monitoring, Kubernetes a správa serverů">
+  <meta property="og:description" content="Monitoring (Zabbix, Prometheus, Grafana), Kubernetes a pipeline v Azure DevOps, správa Linuxu a Windows serverů a malé weby pro firmy bez vlastního ops týmu.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#0b120d">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Martian+Mono:wdth,wght@75..112.5,400..700&display=swap" rel="stylesheet">
+  <link href="styles/site.css" rel="stylesheet">
+  <script>document.documentElement.classList.add('js');</script>
 </head>
-<body class="bg-gray-900">
-    <div id="root"></div>
-    <script type="text/babel" src="components/Navbar.js"></script>
-    <script type="text/babel" src="components/Hero.js"></script>
-    <script type="text/babel" src="components/Services.js"></script>
-    <script type="text/babel" src="components/Projects.js"></script>
-    <script type="text/babel" src="components/Process.js"></script>
-    <script type="text/babel" src="components/Tools.js"></script>
-    <script type="text/babel" src="components/Contact.js"></script>
-    <script type="text/babel" src="components/Footer.js"></script>
-    <script type="text/babel" src="app.js"></script>
-    <script type="text/babel" src="components/Features.js"></script>
-    <script type="text/babel" src="components/Testimonials.js"></script>
-    <script type="text/babel" src="components/Pricing.js"></script>
-    <script type="text/babel" src="components/Skills.js"></script>
+<body>
+  <a class="skip" href="#main">Přeskočit na obsah</a>
+
+  <header class="nav" data-nav>
+    <div class="container nav__row">
+      <a class="nav__mark" href="#top" aria-label="sbck.cz, na začátek">sbck</a>
+      <nav class="nav__links" aria-label="Sekce">
+        <a href="#sluzby">služby</a>
+        <a href="#nastroje">nástroje</a>
+        <a href="#spoluprace">spolupráce</a>
+        <a href="#kontakt">kontakt</a>
+      </nav>
+      <a class="btn btn--quiet btn--sm" href="mailto:info@sbck.cz?subject=Dotaz%20z%20sbck.cz">Napsat e-mail</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <canvas class="hero__field" data-glyph="field" aria-hidden="true"></canvas>
+      <button class="hero__pause" type="button" data-field-toggle aria-pressed="false" aria-label="Zastavit animaci" hidden>
+        <svg class="i-pause" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="4" width="4" height="16"/><rect x="14" y="4" width="4" height="16"/></svg>
+        <svg class="i-play" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4l13 8-13 8z"/></svg>
+      </button>
+      <div class="container hero__inner">
+        <h1 id="hero-title" class="hero__title"><span class="hl"><span style="--i:0">Kdo se stará</span></span> <span class="hl"><span style="--i:1">o&nbsp;vaše servery?<span class="caret" aria-hidden="true"></span></span></span></h1>
+        <p class="lead hero__lead" data-enter style="--i:4">Monitoring, Kubernetes a&nbsp;správa serverů pro firmy bez vlastního ops týmu.</p>
+        <div class="hero__actions" data-enter style="--i:5">
+          <a class="btn btn--primary" href="mailto:info@sbck.cz?subject=Dotaz%20z%20sbck.cz">Napsat e-mail</a>
+          <a class="btn btn--quiet" href="#sluzby">Co přesně dělám</a>
+        </div>
+          <div class="copyline" data-copy data-enter style="--i:6">
+            <span class="copyline__prompt" aria-hidden="true">$</span>
+            <span class="copyline__cmd">mail <span class="copyline__arg" data-copy-text>info@sbck.cz</span></span>
+            <button class="copyline__btn" type="button" data-copy-btn aria-label="Zkopírovat e-mailovou adresu">
+              <svg class="i-copy" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><rect x="9" y="9" width="12" height="12"/><path d="M5 15H3V3h12v2"/></svg>
+              <svg class="i-tick" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M4 12l5 5L20 6"/></svg>
+            </button>
+            <span class="visually-hidden" aria-live="polite" data-copy-status></span>
+          </div>
+      </div>
+    </section>
+
+    <div class="anchor" id="sluzby"></div>
+    <section class="sheet services" aria-labelledby="services-title">
+      <div class="container">
+        <div class="head-split">
+          <h2 id="services-title">Co přesně dělám?</h2>
+          <p class="lead">Čtyři oblasti, jeden člověk, který má přístup ke všem.</p>
+        </div>
+        <ol class="svc">
+          <li class="svc__row">
+            <h3 class="svc__title">Monitoring</h3>
+            <p class="svc__line">Dashboardy a&nbsp;alerty, které ukážou problém dřív než telefon od zákazníka.</p>
+            <ul class="chips" aria-label="Nástroje"><li>Zabbix</li><li>Prometheus</li><li>Grafana</li><li>alerting</li></ul>
+            <a class="sq" href="mailto:info@sbck.cz?subject=Monitoring" aria-label="Poptat monitoring e-mailem"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+          </li>
+          <li class="svc__row">
+            <h3 class="svc__title">Kubernetes a&nbsp;DevOps</h3>
+            <p class="svc__line">Pipeline od commitu po nasazení a&nbsp;cluster, na který se dá spolehnout.</p>
+            <ul class="chips" aria-label="Nástroje"><li>Kubernetes</li><li>Azure DevOps</li><li>Docker</li><li>pipelines</li></ul>
+            <a class="sq" href="mailto:info@sbck.cz?subject=Kubernetes%20a%20DevOps" aria-label="Poptat Kubernetes a DevOps e-mailem"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+          </li>
+          <li class="svc__row">
+            <h3 class="svc__title">Správa serverů</h3>
+            <p class="svc__line">Linux i&nbsp;Windows Server: aktualizace, zálohy a&nbsp;přístupy, o&nbsp;které se nemusíte starat.</p>
+            <ul class="chips" aria-label="Oblasti"><li>Linux</li><li>Windows Server</li><li>aktualizace</li><li>zálohy</li></ul>
+            <a class="sq" href="mailto:info@sbck.cz?subject=Spr%C3%A1va%20server%C5%AF" aria-label="Poptat správu serverů e-mailem"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+          </li>
+          <li class="svc__row">
+            <h3 class="svc__title">Malé weby</h3>
+            <p class="svc__line">Jednoduchý web, nasazený a&nbsp;hlídaný stejně jako zbytek infrastruktury.</p>
+            <ul class="chips" aria-label="Oblasti"><li>hosting</li><li>HTTPS</li><li>nasazení</li></ul>
+            <a class="sq" href="mailto:info@sbck.cz?subject=Mal%C3%BD%20web" aria-label="Poptat malý web e-mailem"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <div class="anchor" id="nastroje"></div>
+    <section class="sheet tools" aria-labelledby="tools-title">
+      <div class="container">
+        <div class="head-split">
+          <h2 id="tools-title">Na čem to poběží?</h2>
+          <p class="lead">Nástroje, které nasazuji a&nbsp;spravuji.</p>
+        </div>
+        <p class="words" data-words>
+          <span>Zabbix</span> <span>Prometheus</span> <span>Grafana</span> <span>Kubernetes</span> <span>Docker</span> <span>Azure&nbsp;DevOps</span> <span>Linux</span> <span>Windows&nbsp;Server</span> <span>Git</span>
+        </p>
+      </div>
+    </section>
+
+    <div class="anchor" id="spoluprace"></div>
+    <section class="sheet process" aria-labelledby="process-title">
+      <div class="container">
+        <div class="head-split">
+          <h2 id="process-title">Čtyři kroky od <span class="nowrap">e-mailu</span> k&nbsp;provozu.</h2>
+          <p class="lead">Na konci je server, který se hlídá sám.</p>
+        </div>
+        <ol class="cells">
+          <li class="cell"><h3>Analýza</h3><p>Projdu, co dnes běží, a&nbsp;kde to drhne.</p></li>
+          <li class="cell"><h3>Návrh</h3><p>Řešení podle vašich požadavků, ne podle šablony.</p></li>
+          <li class="cell"><h3>Implementace</h3><p>Nasazení s&nbsp;důrazem na bezpečnost, změny přes git.</p></li>
+          <li class="cell"><h3>Monitoring</h3><p>Průběžné sledování a&nbsp;ladění výkonu.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <div class="anchor" id="naprimo"></div>
+    <section class="sheet why" aria-labelledby="why-title">
+      <div class="container why__grid">
+        <h2 id="why-title">Proč napřímo, ne přes agenturu?</h2>
+        <figure class="diff" data-diff aria-label="Rozdíl mezi agenturou a spoluprací napřímo">
+          <div class="diff__head"><span>--- a/agentura</span><span>+++ b/sbck</span></div>
+          <ol class="diff__body">
+            <li class="ctx">@@ kdo vám spravuje servery @@</li>
+            <li class="del">obchodník mezi vámi a&nbsp;technikem</li>
+            <li class="del">tiket, fronta a&nbsp;čekání</li>
+            <li class="add">píšete tomu, kdo má přístup k&nbsp;serveru</li>
+            <li class="add">nasazení přes pipeline v&nbsp;Azure DevOps</li>
+            <li class="add">alerty ze Zabbixu chodí tomu, kdo je vyřeší</li>
+          </ol>
+        </figure>
+      </div>
+    </section>
+
+    <div class="anchor" id="kontakt"></div>
+    <section class="sheet close" aria-labelledby="close-title">
+      <div class="container close__grid">
+        <div>
+          <h2 id="close-title">Napište, co vám běží.</h2>
+          <p class="lead close__lead">Stačí pár vět o&nbsp;tom, co máte a&nbsp;co potřebujete.</p>
+        </div>
+        <div class="close__act">
+          <a class="close__mail" href="mailto:info@sbck.cz?subject=Dotaz%20z%20sbck.cz">info@sbck.cz</a>
+          <a class="btn btn--primary" href="mailto:info@sbck.cz?subject=Dotaz%20z%20sbck.cz">Napsat e-mail</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="sheet foot">
+    <div class="container">
+      <div class="foot__row">
+        <p class="foot__line">Monitoring, DevOps a&nbsp;správa serverů.</p>
+        <nav class="foot__links" aria-label="Patička">
+          <a href="#sluzby">služby</a>
+          <a href="#nastroje">nástroje</a>
+          <a href="#spoluprace">spolupráce</a>
+          <a href="#kontakt">kontakt</a>
+          <a href="https://www.linkedin.com/in/sbecak/" rel="me">LinkedIn</a>
+        </nav>
+      </div>
+      <div class="mark" aria-hidden="true">
+        <span class="mark__text">sbck</span>
+        <canvas class="mark__canvas" data-glyph="mark"></canvas>
+      </div>
+      <p class="foot__legal">© 2026 sbck.cz</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js" defer></script>
+  <script src="site.js" defer></script>
 </body>
 </html>
